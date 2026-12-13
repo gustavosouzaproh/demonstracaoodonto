@@ -10,6 +10,19 @@ const pages = ['index.html', 'sobre-o-projeto.html', 'politica-de-privacidade.ht
 for (const name of [...pages, 'script.js', 'robots.txt', 'sitemap.xml']) {
   await fs.copyFile(path.join(root, name), path.join(output, name));
 }
+const verificationTags = [
+  ['google-site-verification', process.env.GOOGLE_SITE_VERIFICATION],
+  ['msvalidate.01', process.env.BING_SITE_VERIFICATION],
+].filter(([, token]) => token?.trim()).map(([name, token]) => {
+  const value = token.trim();
+  if (!/^[a-zA-Z0-9_-]+$/.test(value)) throw new Error('Invalid site verification token: ' + name);
+  return '  <meta name="' + name + '" content="' + value + '">';
+});
+if (verificationTags.length) {
+  const homePath = path.join(output, 'index.html');
+  const home = await fs.readFile(homePath, 'utf8');
+  await fs.writeFile(homePath, home.replace('</head>', verificationTags.join('\n') + '\n</head>'));
+}
 const css = await fs.readFile(path.join(root, 'styles.css'), 'utf8');
 const compiledCss = await transform(css, { loader: 'css', minify: true, target: ['chrome105', 'safari15'] });
 await fs.writeFile(path.join(output, 'styles.css'), compiledCss.code);

@@ -191,6 +191,7 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 
 /* Informações e navegação do projeto demonstrativo */
 .project-faq { background: var(--paper); padding-block: clamp(3rem, 7vw, 6.5rem); }
+.project-faq--embedded { background: transparent; padding-block: 0; }
 .project-faq h2 { margin-bottom: 1.5rem; }
 .project-faq details { max-width: 48rem; border-bottom: 1px solid var(--line); }
 .project-faq summary { cursor: pointer; min-height: 44px; padding-block: .8rem; font-weight: 600; }
