@@ -33,9 +33,3 @@ Create a square photorealistic fictional BEFORE/AFTER smile-simulation diptych f
 ## simulacao-03.webp
 
 Generate a square photorealistic invented smile-simulation diptych for a fictional dental clinic presentation. Exactly two equally sized portrait panels. SAME fictional Black adult woman around 30, short natural curly hair, deep brown skin, no glasses, front-facing, warm subtle smile, identical mouth opening and camera framing from forehead to below chin. Identical facial anatomy and lighting in both images, same plain warm ivory backdrop, a thin ivory vertical divider. Left teeth have minor uneven alignment and natural small gaps, right teeth are aligned with realistic healthy ivory shade, not glowing. Entire face visible independently on both sides, no cropping of head or chin. Beautiful natural skin texture, honest editorial photo feel. No real patient, no brand, no watermark, no words or labels. This will be explicitly labeled a synthetic illustrative smile simulation by the website.
-
-## Imagens de SEO
-
-- `hero-demo-480.webp` e `hero-demo-720.webp` são versões responsivas da imagem de abertura.
-- `aura-odontologia-compartilhamento.jpg` reutiliza o retrato de abertura com a paleta da Aura, em 1200 × 630.
-- `favicon.ico`, `favicon-32.png` e `apple-touch-icon.png` usam a inicial estilizada da marca.

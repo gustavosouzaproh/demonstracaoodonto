@@ -1,6 +1,0 @@
-# Em GitHub Pages de projeto, os buscadores consultam /robots.txt na raiz do host.
-# Este arquivo é efetivo ao publicar em um domínio dedicado.
-User-agent: *
-Allow: /
-
-Sitemap: https://gustavosouzaproh.github.io/demonstracaoodonto/sitemap.xml
